@@ -150,15 +150,6 @@ flutter run
 - Aryam Alshehri
 - Reema Al-Subaie
 
-## Academic Information
-
-- **University:** Imam Mohammad Ibn Saud Islamic University (IMSIU)
-- **College:** College of Computer and Information Sciences
-- **Department:** Computer Science
-- **Course:** CS1350 — Software Engineering I
-- **Instructor:** Dr. Rawan Albusayli
-- **Academic Year:** 2025–2026
-
 ---
 
 Developed collaboratively as part of an academic software engineering project.
