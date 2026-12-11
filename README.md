@@ -14,34 +14,12 @@ Developed using Flutter and Dart, the project focuses on improving operational e
 
 ## Core System Modules
 
-### Train and Schedule Management
-- Train creation, modification, and deletion.
-- Schedule creation, modification, and deletion.
-- Departure and arrival time management.
-- Seat capacity and ticket pricing management.
-- Train availability monitoring.
-
-### Passenger Management
-- Passenger registration.
-- Passenger information management.
-- Passenger booking history.
-
-### Reservation and Ticketing
-- Ticket reservation and cancellation.
-- Seat availability validation.
-- Automatic seat capacity updates.
-- Booking confirmation.
-
-### User Management
-- User authentication.
-- Administrator and staff roles.
-- Access control.
-- Input validation and error handling.
-
-### Dashboard and Reporting
-- Operational statistics.
-- Reservation monitoring.
-- Revenue and occupancy analysis.
+- **Train & Schedule Management:** Manage trains, routes, schedules, seat capacity, and ticket pricing.
+- **Passenger Management:** Register passengers and manage their information and booking history.
+- **Reservation & Ticketing:** Process bookings, cancellations, and seat allocation.
+- **User Management:** Manage authentication, user roles, and access permissions.
+- **Dashboard & Reporting:** Monitor operational statistics, revenue, and occupancy rates.
+- **Security & Validation:** Maintain data integrity and validate user inputs.
 
 ## Technologies & Methodologies
 
